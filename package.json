@@ -1,0 +1,14 @@
+{
+  "name": "cf-vcap-extractor",
+  "version": "1.0.0",
+  "description": "Extract and minify VCAP_SERVICES from cf env output",
+  "type": "module",
+  "bin": {
+    "cf-vcap": "./bin/extract-vcap.js"
+  },
+  "author": "Brayams Ramos Mera",
+  "license": "MIT",
+  "dependencies": {
+    "clipboardy": "^4.0.0"
+  }
+}
